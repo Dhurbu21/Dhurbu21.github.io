@@ -285,3 +285,16 @@ footer .gold{color:var(--gold);}
 .dg .step{font-size:9.5px;font-weight:700;letter-spacing:.14em;fill:var(--gold-ink);}
 .dg .ln{stroke:var(--navy);stroke-width:1.5;fill:none;}
 .dg .ln.g{stroke:var(--gold-ink);stroke-dasharray:5 4;}
+
+/* ---------- fixes: anchor offset, no fade on worked examples, readable diagrams on phones ---------- */
+html{scroll-padding-top:96px;}
+@media (max-width:720px){html{scroll-padding-top:180px;}}
+.wex{scroll-margin-top:0;}
+.js .wex.reveal{opacity:1;transform:none;transition:none;}
+.wex .diagram .cap{max-width:none;}
+@media (max-width:720px){
+  .wex .diagram{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .wex .diagram svg{min-width:720px;}
+  .wex .diagram::before{content:"Swipe to see the full diagram →";display:block;font-size:.75rem;font-weight:600;color:var(--gold-ink);margin:0 0 .6rem;position:sticky;left:0;}
+  .wex .diagram .cap{text-align:left;position:sticky;left:0;max-width:calc(100vw - 6rem);}
+}
