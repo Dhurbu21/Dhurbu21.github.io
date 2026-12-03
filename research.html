@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Research — Dharmendra Kalauni</title>
-<meta name="description" content="Research of Dharmendra Kalauni — machine learning for causal inference, treatment-effect heterogeneity, dynamic treatment regimes, and adaptive programs in education and Extension." />
+<meta name="description" content="Research of Dharmendra Kalauni — AI, machine learning, causal inference, and natural language processing for agricultural social science, program evaluation, and Cooperative Extension." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -29,74 +29,318 @@
 
 <div class="page-head light"><div class="wrap">
   <p class="label">Research</p>
-  <h1>Machine learning for causal evidence and adaptive programs.</h1>
-  <p>Strong theoretical and empirical foundation in quantitative methods and machine learning </p>
+  <h1>AI and computational methods for human behavior, evidence, and Extension.</h1>
+  <p>Interdisciplinary research that connects machine learning, causal inference, and natural language processing with practical problems in agricultural and natural resource management, organizational learning, and workforce development.</p>
 </div></div>
 
+<!-- ================= AGENDA ================= -->
 <section class="section">
   <div class="wrap">
+    <div class="question reveal">
+      <p class="tagline">The guiding question</p>
+      <blockquote>How can <em>AI and computational approaches</em> improve our understanding of human behavior, strengthen evidence-based decision-making, and enhance educational and Extension systems?</blockquote>
+    </div>
+
+    <p class="label">Research agenda</p>
+    <div class="areas reveal">
+      <div class="area">
+        <span class="ix">AREA 01</span>
+        <h3>Computational methods and methodological innovation in agricultural social science</h3>
+        <p>I apply machine learning and computational methods to complex behavioral and social questions in agricultural systems. I'm especially interested in how these methods can <b>complement traditional statistics</b>, make analyses more rigorous, and reveal patterns that conventional techniques alone can miss.</p>
+        <p>My future work will keep testing how computational methods can strengthen established research designs, improve behavioral prediction, and support more rigorous evaluation of agricultural education, communication, and Extension interventions.</p>
+        <p class="ex">Worked examples: <a href="#water">Water-conservation segments →</a> &nbsp; <a href="#aea">Predicting evaluative inquiry →</a></p>
+      </div>
+      <div class="area">
+        <span class="ix">AREA 02</span>
+        <h3>AI-enabled evaluation, agricultural communication, and advisory systems</h3>
+        <p>Large, decentralized institutions like Cooperative Extension collect far more information than they can easily use. I develop AI approaches that turn complex, underused data into <b>actionable evidence</b> for program improvement, stakeholder engagement, and organizational decisions.</p>
+        <p>At UF's Program Development &amp; Evaluation Center, I work with the AI/Business Intelligence team and have helped <b>train and test AI agents and virtual assistants</b> for Extension programming and evaluation. That work drives my next question: beyond building AI tools, are they useful, reliable, accessible, and adopted in real organizations? I plan to study how AI-powered advisory systems, conversational agents, and automated analytics can help Extension professionals share research-based information, respond to stakeholders, and evaluate outcomes.</p>
+        <p class="ex">Worked example: <a href="#nlp">NLP of Extension client feedback →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THREADS ================= -->
+<section class="section">
+  <div class="wrap">
+    <p class="label">Methodological threads</p>
+    <h2 class="sec-head reveal">Six threads, one toolkit.</h2>
     <p class="lead-para reveal">
-      My methodological program connects four threads. Together, they provide the technical basis for the
-      <b>personalized learning, predictive analytics, and adaptive assessment</b> that modern education and
-      Extension increasingly require.
+      Together, these threads give me the technical basis for the <b>personalized learning, predictive analytics,
+      adaptive assessment, and AI-enabled evaluation</b> that modern education and Extension increasingly need.
     </p>
 
     <div class="threads reveal">
       <div class="thread">
         <span class="ix">THREAD 01</span>
         <h4>Machine learning for causal inference</h4>
-        <p>Where randomized experiments are not feasible, I apply supervised learning to estimate propensity scores in quasi-experimental designs — improving the credibility of causal estimates from observational data.</p>
-        <div class="meth"><span>Random forests</span><span>Gradient boosting</span><span>Neural networks</span></div>
+        <p>When randomized experiments aren't feasible, I use supervised learning to estimate propensity scores in quasi-experimental designs. This makes causal estimates from observational data more credible.</p>
+        <div class="meth"><span>Random forests</span><span>XGBoost / gradient boosting</span><span>Neural networks</span></div>
       </div>
       <div class="thread">
         <span class="ix">THREAD 02</span>
         <h4>Treatment-effect heterogeneity</h4>
-        <p>I use machine learning to measure how a program's effects vary across individuals and subgroups — drawing on supervised methods for heterogeneity and unsupervised methods to surface latent segments.</p>
+        <p>I use machine learning to measure how a program's effects vary across individuals and subgroups. Supervised methods estimate the heterogeneity, and unsupervised methods surface latent segments.</p>
         <div class="meth"><span>Causal forests</span><span>BART</span><span>Meta-learners</span><span>Latent class / mixture models</span></div>
       </div>
       <div class="thread">
         <span class="ix">THREAD 03</span>
         <h4>Adaptive, sequential interventions</h4>
-        <p>I work with dynamic treatment regimes, applying reinforcement learning to optimize the sequencing of interventions and adapt them to how individuals respond over time.</p>
+        <p>I work with dynamic treatment regimes, using reinforcement learning to optimize the order of interventions and adapt them to how individuals respond over time.</p>
         <div class="meth"><span>Dynamic treatment regimes</span><span>Reinforcement learning</span></div>
       </div>
       <div class="thread">
         <span class="ix">THREAD 04</span>
-        <h4>Toward personalized learning</h4>
-        <p>These methods come together as a technical foundation for personalized learning, predictive analytics, and adaptive assessment — tailoring educational and Extension programs to the people they serve.</p>
-        <div class="meth"><span>Personalized learning</span><span>Predictive analytics</span><span>Adaptive assessment</span></div>
+        <h4>Predictive analytics and personalized learning</h4>
+        <p>I test machine learning against traditional regression to find out which individual and organizational factors best predict behavior. This builds the foundation for personalized learning and adaptive assessment.</p>
+        <div class="meth"><span>Predictive analytics</span><span>Variable importance</span><span>Adaptive assessment</span></div>
       </div>
-    </div>
-
-    <div class="featured reveal">
-      <p class="tagline">Worked example</p>
-      <h3>Do water-conservation behaviors predict water-quality protection? A machine-learning causal analysis.</h3>
-      <p>
-        I used <b>unsupervised learning (latent class analysis)</b> to group residents into distinct behavioral
-        segments based on how they engaged in water-conservation practices. I then used <b>supervised learning</b>
-        — random forests, gradient boosting, and neural networks — to estimate propensity scores, allowing me to
-        measure whether belonging to a given segment actually affected residents' water-quality protection
-        behaviors. I presented findings from this work at the 2026 Southern Region AAAE Conference.
-      </p>
-      <p class="cite">
-        <b>Kalauni, D.</b>, Lang, E. K., Warner, L. A., Shen, Q., &amp; Ahn, J. (in review). Are urban landscape
-        water-conservation behaviors associated with engagement in water-quality protection practices?
-        <span class="vn">Urban Forestry &amp; Urban Greening — manuscript under review. Working paper available on request.</span>
-      </p>
-      <p style="margin-top:1.4rem;">
-        <a class="btn btn-ghost-light" href="https://scholar.google.com/citations?hl=en&amp;user=44QvjcsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">View on Google Scholar →</a>
-      </p>
+      <div class="thread new">
+        <span class="ix">THREAD 05</span><span class="new-pill">Ongoing</span>
+        <h4>Natural language processing for qualitative evidence</h4>
+        <p>I apply NLP to open-ended survey responses so Extension can analyze thousands of client comments systematically. Unsupervised learning finds themes, and supervised classifiers show how satisfied and dissatisfied clients differ.</p>
+        <div class="meth"><span>Text mining</span><span>Topic / theme discovery</span><span>Text classification</span></div>
+      </div>
+      <div class="thread new">
+        <span class="ix">THREAD 06</span><span class="new-pill">Ongoing</span>
+        <h4>AI agents and advisory systems</h4>
+        <p>I help train and test AI agents and virtual assistants that support Extension programming and evaluation. I also study whether these tools are useful, reliable, accessible, and actually adopted.</p>
+        <div class="meth"><span>AI agents</span><span>Conversational assistants</span><span>Human-centered evaluation of AI</span></div>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- ================= WORKED EXAMPLES ================= -->
 <section class="section">
   <div class="wrap">
-    <p class="label">Current dissertation</p>
+    <p class="label">Worked examples</p>
+    <h2 class="sec-head reveal">From method to finding.</h2>
+    <p class="lead-para reveal">Three studies that show how I use machine learning and NLP to answer applied questions. Each diagram traces the analytical pipeline from raw data to evidence.</p>
+    <div class="ex-nav reveal">
+      <a href="#water">01 · Water-conservation behavior</a>
+      <a href="#aea">02 · Predicting evaluative inquiry</a>
+      <a href="#nlp">03 · NLP of client feedback</a>
+    </div>
+
+    <!-- 01 WATER -->
+    <article class="wex reveal" id="water">
+      <div class="top"><p class="tagline">Worked example 01 · Area 01</p><span class="status">Under review · Society &amp; Natural Resources</span></div>
+      <h3>Do water-conservation behaviors predict water-quality protection? A machine-learning causal analysis.</h3>
+      <div class="meth"><span>Latent class analysis</span><span>Random Forest</span><span>XGBoost</span><span>Propensity scores</span><span>Causal inference</span></div>
+      <p>
+        I used <b>unsupervised learning</b> to group residents into distinct segments based on how they engage in
+        water-conservation practices. Then I compared <b>Random Forest and XGBoost</b> for estimating propensity
+        scores, and used them to test whether segment membership is associated with residents' water-quality
+        protection practices. The study shows what's possible when <b>person-centered analysis</b> is combined with
+        machine learning and causal inference to untangle complex behavioral relationships.
+      </p>
+      <div class="diagram">
+        <svg class="dg" viewBox="0 0 800 290" role="img" aria-label="Pipeline: resident survey, latent class segments, propensity scores from Random Forest and XGBoost, then effect on water-quality protection practices.">
+          <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0A1628"/></marker></defs>
+          <text class="step" x="85" y="22" text-anchor="middle">1 · SURVEY</text>
+          <text class="step" x="295" y="22" text-anchor="middle">2 · SEGMENT</text>
+          <text class="step" x="510" y="22" text-anchor="middle">3 · BALANCE</text>
+          <text class="step" x="712" y="22" text-anchor="middle">4 · ESTIMATE</text>
+          <!-- 1 survey -->
+          <rect class="box" x="10" y="38" width="150" height="230" rx="8"/>
+          <text class="t" x="85" y="66" text-anchor="middle">Urban residents</text>
+          <text class="s" x="85" y="82" text-anchor="middle">landscape water use</text>
+          <g transform="translate(36,104)">
+            <rect x="0" y="0" width="12" height="12" rx="2" fill="none" stroke="#9A7B2E"/><path d="M2.5,6 l3,3 l5,-6" stroke="#9A7B2E" stroke-width="1.6" fill="none"/><rect x="20" y="3" width="58" height="6" rx="3" fill="#E5E1D7"/>
+            <rect x="0" y="26" width="12" height="12" rx="2" fill="none" stroke="#9A7B2E"/><rect x="20" y="29" width="46" height="6" rx="3" fill="#E5E1D7"/>
+            <rect x="0" y="52" width="12" height="12" rx="2" fill="none" stroke="#9A7B2E"/><path d="M2.5,58 l3,3 l5,-6" stroke="#9A7B2E" stroke-width="1.6" fill="none"/><rect x="20" y="55" width="66" height="6" rx="3" fill="#E5E1D7"/>
+            <rect x="0" y="78" width="12" height="12" rx="2" fill="none" stroke="#9A7B2E"/><path d="M2.5,84 l3,3 l5,-6" stroke="#9A7B2E" stroke-width="1.6" fill="none"/><rect x="20" y="81" width="52" height="6" rx="3" fill="#E5E1D7"/>
+          </g>
+          <text class="s" x="85" y="226" text-anchor="middle">water-conservation</text>
+          <text class="s" x="85" y="240" text-anchor="middle">practices</text>
+          <!-- 2 LCA -->
+          <rect class="box" x="200" y="38" width="190" height="230" rx="8"/>
+          <text class="t" x="295" y="66" text-anchor="middle">Latent class analysis</text>
+          <text class="s" x="295" y="82" text-anchor="middle">unsupervised learning</text>
+          <g fill="#C8A96E"><circle cx="240" cy="128" r="5"/><circle cx="253" cy="118" r="5"/><circle cx="248" cy="140" r="5"/><circle cx="262" cy="132" r="5"/><circle cx="234" cy="148" r="5"/></g>
+          <g fill="#0A1628"><circle cx="330" cy="118" r="5"/><circle cx="344" cy="128" r="5"/><circle cx="335" cy="138" r="5"/><circle cx="350" cy="112" r="5"/><circle cx="322" cy="132" r="5"/></g>
+          <g fill="#8C97A8"><circle cx="282" cy="186" r="5"/><circle cx="296" cy="178" r="5"/><circle cx="305" cy="192" r="5"/><circle cx="290" cy="200" r="5"/><circle cx="312" cy="180" r="5"/></g>
+          <circle cx="249" cy="134" r="27" fill="none" stroke="#C8A96E" stroke-dasharray="3 3"/>
+          <circle cx="337" cy="126" r="27" fill="none" stroke="#0A1628" stroke-dasharray="3 3"/>
+          <circle cx="297" cy="189" r="27" fill="none" stroke="#8C97A8" stroke-dasharray="3 3"/>
+          <text class="s" x="295" y="244" text-anchor="middle">distinct behavioral segments</text>
+          <!-- 3 PS -->
+          <rect class="box gold" x="430" y="38" width="160" height="230" rx="8"/>
+          <text class="t" x="510" y="66" text-anchor="middle">Propensity scores</text>
+          <text class="s" x="510" y="82" text-anchor="middle">supervised learning</text>
+          <rect x="450" y="104" width="120" height="34" rx="17" fill="#0A1628"/><text class="tw" x="510" y="126" text-anchor="middle" font-size="12">Random Forest</text>
+          <text class="s" x="510" y="160" text-anchor="middle">vs.</text>
+          <rect x="450" y="172" width="120" height="34" rx="17" fill="#0A1628"/><text class="tw" x="510" y="194" text-anchor="middle" font-size="12">XGBoost</text>
+          <text class="s" x="510" y="236" text-anchor="middle">compare models,</text>
+          <text class="s" x="510" y="250" text-anchor="middle">check balance</text>
+          <!-- 4 outcome -->
+          <rect class="box dark" x="632" y="38" width="160" height="230" rx="8"/>
+          <path d="M712,92 C712,92 690,120 690,136 a22,22 0 0 0 44,0 C734,120 712,92 712,92z" fill="#C8A96E"/>
+          <text class="tw" x="712" y="196" text-anchor="middle">Water-quality</text>
+          <text class="tw" x="712" y="213" text-anchor="middle">protection</text>
+          <text class="sw" x="712" y="236" text-anchor="middle">effect of segment</text>
+          <text class="sw" x="712" y="250" text-anchor="middle">membership</text>
+          <path class="ln" d="M160,153 L196,153" marker-end="url(#a1)"/>
+          <path class="ln" d="M390,153 L426,153" marker-end="url(#a1)"/>
+          <path class="ln" d="M590,153 L628,153" marker-end="url(#a1)"/>
+        </svg>
+        <p class="cap">Analytical pipeline: person-centered segmentation → machine-learning propensity scores → causal estimate</p>
+      </div>
+      <p class="cite">
+        <b>Kalauni, D.</b>, Lang, E. K., Warner, L. A., Shen, Q., &amp; Ahn, J. (in review). Are urban landscape
+        water-conservation behaviors associated with engagement in water-quality protection practices?
+        <span class="vn">Society &amp; Natural Resources — manuscript under review. Presented at the 2026 Southern Region AAAE Conference. Working paper available on request.</span>
+      </p>
+    </article>
+
+    <!-- 02 AEA -->
+    <article class="wex reveal" id="aea">
+      <div class="top"><p class="tagline">Worked example 02 · Area 01</p><span class="status">Presented · American Evaluation Association 2026</span></div>
+      <h3>What predicts evaluative inquiry and reflective practice? Random forest vs. linear regression.</h3>
+      <div class="meth"><span>Random forest</span><span>Linear regression</span><span>Predictive analytics</span><span>Variable importance</span></div>
+      <p>
+        This line of work grew out of my dissertation. Using survey data from <b>UF/IFAS Extension professionals</b>,
+        I ran <b>random forest alongside traditional linear regression</b> to see how individual, organizational, and
+        demographic factors predict engagement in evaluative inquiry and reflective practice. Running the two
+        models side by side shows what machine learning adds to established methods: it can capture
+        <b>nonlinear relationships and interactions</b> and rank which factors matter most for prediction.
+      </p>
+      <div class="diagram">
+        <svg class="dg" viewBox="0 0 800 270" role="img" aria-label="Individual, organizational, and demographic factors feed both a linear regression and a random forest model, which are compared on predicting evaluative inquiry and reflective practice.">
+          <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0A1628"/></marker></defs>
+          <text class="step" x="105" y="22" text-anchor="middle">PREDICTORS</text>
+          <text class="step" x="400" y="22" text-anchor="middle">TWO MODELS, SAME DATA</text>
+          <text class="step" x="695" y="22" text-anchor="middle">OUTCOME</text>
+          <rect class="box" x="10" y="38" width="190" height="58" rx="8"/><text class="t" x="105" y="63" text-anchor="middle">Individual factors</text><text class="s" x="105" y="80" text-anchor="middle">skills, attitudes, experience</text>
+          <rect class="box" x="10" y="110" width="190" height="58" rx="8"/><text class="t" x="105" y="135" text-anchor="middle">Organizational factors</text><text class="s" x="105" y="152" text-anchor="middle">leadership, culture, resources</text>
+          <rect class="box" x="10" y="182" width="190" height="58" rx="8"/><text class="t" x="105" y="207" text-anchor="middle">Demographic factors</text><text class="s" x="105" y="224" text-anchor="middle">role, tenure, background</text>
+          <!-- models -->
+          <rect class="box" x="300" y="44" width="200" height="82" rx="8"/>
+          <path d="M318,110 L372,62" stroke="#9A7B2E" stroke-width="2"/>
+          <g fill="#0A1628"><circle cx="324" cy="98" r="2.6"/><circle cx="333" cy="104" r="2.6"/><circle cx="340" cy="86" r="2.6"/><circle cx="350" cy="88" r="2.6"/><circle cx="356" cy="72" r="2.6"/><circle cx="366" cy="76" r="2.6"/></g>
+          <text class="t" x="438" y="80" text-anchor="middle">Linear</text><text class="t" x="438" y="96" text-anchor="middle">regression</text><text class="s" x="438" y="113" text-anchor="middle">interpretable</text>
+          <rect class="box gold" x="300" y="152" width="200" height="88" rx="8"/>
+          <g stroke="#0A1628" stroke-width="1.3" fill="none"><path d="M345,168 L330,186 M345,168 L360,186 M330,186 L322,204 M330,186 L338,204 M360,186 L368,204"/></g>
+          <g fill="#C8A96E"><circle cx="345" cy="168" r="4"/><circle cx="330" cy="186" r="4"/><circle cx="360" cy="186" r="4"/><circle cx="322" cy="206" r="3.4"/><circle cx="338" cy="206" r="3.4"/><circle cx="368" cy="206" r="3.4"/></g>
+          <text class="t" x="438" y="190" text-anchor="middle">Random</text><text class="t" x="438" y="206" text-anchor="middle">forest</text><text class="s" x="438" y="223" text-anchor="middle">nonlinear, interactions</text>
+          <!-- outcome -->
+          <rect class="box dark" x="590" y="70" width="200" height="140" rx="8"/>
+          <text class="tw" x="690" y="110" text-anchor="middle">Evaluative inquiry &amp;</text>
+          <text class="tw" x="690" y="127" text-anchor="middle">reflective practice</text>
+          <text class="sw" x="690" y="160" text-anchor="middle">compare predictive accuracy</text>
+          <text class="sw" x="690" y="176" text-anchor="middle">+ which factors matter most</text>
+          <g class="ln" stroke-opacity=".55">
+            <path d="M200,67 L298,85"/><path d="M200,139 L298,92"/><path d="M200,211 L298,100"/>
+            <path d="M200,67 L298,186"/><path d="M200,139 L298,194"/><path d="M200,211 L298,202"/>
+          </g>
+          <path class="ln" d="M500,85 L586,122" marker-end="url(#a2)"/>
+          <path class="ln" d="M500,196 L586,160" marker-end="url(#a2)"/>
+        </svg>
+        <p class="cap">Study design: the same predictors feed a traditional model and a machine-learning model, which are compared for prediction and variable importance</p>
+      </div>
+      <p class="cite">
+        Machine learning for predicting evaluative inquiry and reflective practice among UF/IFAS Extension professionals.
+        <span class="vn">Presented at the 2026 American Evaluation Association Conference. Grew out of my dissertation research.</span>
+      </p>
+    </article>
+
+    <!-- 03 NLP -->
+    <article class="wex reveal" id="nlp">
+      <div class="top"><p class="tagline">Worked example 03 · Area 02</p><span class="status live">Ongoing project</span></div>
+      <h3>Listening at scale: natural language processing of Florida Extension client feedback.</h3>
+      <div class="meth"><span>Natural language processing</span><span>Unsupervised theme discovery</span><span>Supervised text classification</span></div>
+      <p>
+        Every year, Florida Cooperative Extension's client surveys collect thousands of <b>open-ended comments</b>,
+        and they're too many to read and code by hand. I'm applying <b>NLP</b> to these responses. Unsupervised
+        learning identifies patterns and themes in client feedback, and I compare <b>supervised classifiers</b> to
+        see how comments from satisfied and dissatisfied clients differ.
+      </p>
+      <p>
+        The broader goal is a <b>scalable, repeatable approach</b> that helps Extension professionals and leaders
+        interpret qualitative feedback systematically and bring stakeholders' voices into program planning,
+        implementation, and evaluation.
+      </p>
+      <div class="diagram">
+        <svg class="dg" viewBox="0 0 800 280" role="img" aria-label="Open-ended client comments are preprocessed, then analyzed with unsupervised theme discovery and supervised classification of satisfied versus dissatisfied clients, producing actionable evidence for Extension.">
+          <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0A1628"/></marker></defs>
+          <text class="step" x="90" y="22" text-anchor="middle">1 · COLLECT</text>
+          <text class="step" x="280" y="22" text-anchor="middle">2 · PREPARE</text>
+          <text class="step" x="490" y="22" text-anchor="middle">3 · ANALYZE</text>
+          <text class="step" x="712" y="22" text-anchor="middle">4 · USE</text>
+          <!-- comments -->
+          <rect class="box" x="10" y="38" width="160" height="222" rx="8"/>
+          <text class="t" x="90" y="64" text-anchor="middle">Client comments</text>
+          <text class="s" x="90" y="80" text-anchor="middle">annual Extension survey</text>
+          <g>
+            <path d="M28,98 h110 a6,6 0 0 1 6,6 v22 a6,6 0 0 1 -6,6 h-82 l-10,9 v-9 h-18 a6,6 0 0 1 -6,-6 v-22 a6,6 0 0 1 6,-6z" fill="#EFE7D6"/>
+            <rect x="36" y="108" width="80" height="5" rx="2.5" fill="#9A7B2E" opacity=".6"/><rect x="36" y="118" width="56" height="5" rx="2.5" fill="#9A7B2E" opacity=".6"/>
+            <path d="M44,152 h110 a6,6 0 0 1 6,6 v22 a6,6 0 0 1 -6,6 h-18 v9 l-10,-9 h-82 a6,6 0 0 1 -6,-6 v-22 a6,6 0 0 1 6,-6z" fill="#E5E8EE"/>
+            <rect x="52" y="162" width="90" height="5" rx="2.5" fill="#0A1628" opacity=".45"/><rect x="52" y="172" width="64" height="5" rx="2.5" fill="#0A1628" opacity=".45"/>
+            <path d="M28,206 h100 a6,6 0 0 1 6,6 v20 a6,6 0 0 1 -6,6 h-72 l-10,9 v-9 h-18 a6,6 0 0 1 -6,-6 v-20 a6,6 0 0 1 6,-6z" fill="#EFE7D6"/>
+            <rect x="36" y="215" width="74" height="5" rx="2.5" fill="#9A7B2E" opacity=".6"/><rect x="36" y="225" width="44" height="5" rx="2.5" fill="#9A7B2E" opacity=".6"/>
+          </g>
+          <!-- preprocess -->
+          <rect class="box" x="205" y="38" width="150" height="222" rx="8"/>
+          <text class="t" x="280" y="64" text-anchor="middle">Text preparation</text>
+          <text class="s" x="280" y="80" text-anchor="middle">clean · tokenize · represent</text>
+          <g font-size="11" font-family="Inter,sans-serif">
+            <rect x="224" y="100" width="54" height="22" rx="11" fill="#0A1628"/><text x="251" y="115" text-anchor="middle" fill="#F4F1EA">staff</text>
+            <rect x="284" y="100" width="54" height="22" rx="11" fill="#0A1628"/><text x="311" y="115" text-anchor="middle" fill="#F4F1EA">helpful</text>
+            <rect x="224" y="130" width="64" height="22" rx="11" fill="#0A1628"/><text x="256" y="145" text-anchor="middle" fill="#F4F1EA">workshop</text>
+            <rect x="294" y="130" width="44" height="22" rx="11" fill="#0A1628"/><text x="316" y="145" text-anchor="middle" fill="#F4F1EA">soil</text>
+            <rect x="224" y="160" width="48" height="22" rx="11" fill="#0A1628"/><text x="248" y="175" text-anchor="middle" fill="#F4F1EA">time</text>
+            <rect x="278" y="160" width="60" height="22" rx="11" fill="#0A1628"/><text x="308" y="175" text-anchor="middle" fill="#F4F1EA">answers</text>
+          </g>
+          <g fill="#C8A96E"><rect x="232" y="204" width="10" height="34"/><rect x="246" y="214" width="10" height="24"/><rect x="260" y="198" width="10" height="40"/><rect x="274" y="220" width="10" height="18"/><rect x="288" y="208" width="10" height="30"/><rect x="302" y="224" width="10" height="14"/><rect x="316" y="212" width="10" height="26"/></g>
+          <!-- unsupervised -->
+          <rect class="box" x="395" y="38" width="195" height="102" rx="8"/>
+          <text class="t" x="492" y="62" text-anchor="middle">Unsupervised</text>
+          <text class="s" x="492" y="77" text-anchor="middle">pattern &amp; theme discovery</text>
+          <g><circle cx="438" cy="108" r="17" fill="#C8A96E" opacity=".85"/><circle cx="482" cy="104" r="12" fill="#0A1628" opacity=".8"/><circle cx="518" cy="112" r="15" fill="#8C97A8"/><circle cx="555" cy="104" r="10" fill="#C8A96E" opacity=".55"/></g>
+          <!-- supervised -->
+          <rect class="box gold" x="395" y="158" width="195" height="102" rx="8"/>
+          <text class="t" x="492" y="182" text-anchor="middle">Supervised</text>
+          <text class="s" x="492" y="197" text-anchor="middle">compare classifiers</text>
+          <rect x="412" y="212" width="76" height="30" rx="15" fill="#E3F4EA" stroke="#3E9B6B"/><text x="450" y="231" text-anchor="middle" font-size="11" font-weight="600" fill="#2C7A52">satisfied</text>
+          <rect x="497" y="212" width="80" height="30" rx="15" fill="#F7E6E3" stroke="#B65A4A"/><text x="537" y="231" text-anchor="middle" font-size="11" font-weight="600" fill="#9A4434">dissatisfied</text>
+          <!-- use -->
+          <rect class="box dark" x="632" y="38" width="160" height="222" rx="8"/>
+          <g transform="translate(690,78)" stroke="#C8A96E" stroke-width="2" fill="none"><path d="M4,40 V20 M16,40 V8 M28,40 V24 M40,40 V0"/><path d="M-2,44 H46"/></g>
+          <text class="tw" x="712" y="150" text-anchor="middle">Actionable</text>
+          <text class="tw" x="712" y="167" text-anchor="middle">evidence</text>
+          <text class="sw" x="712" y="194" text-anchor="middle">Extension leaders</text>
+          <text class="sw" x="712" y="210" text-anchor="middle">program planning</text>
+          <text class="sw" x="712" y="226" text-anchor="middle">evaluation</text>
+          <path class="ln" d="M170,149 L201,149" marker-end="url(#a3)"/>
+          <path class="ln" d="M355,140 L391,92" marker-end="url(#a3)"/>
+          <path class="ln" d="M355,160 L391,206" marker-end="url(#a3)"/>
+          <path class="ln" d="M590,92 L628,134" marker-end="url(#a3)"/>
+          <path class="ln" d="M590,206 L628,166" marker-end="url(#a3)"/>
+        </svg>
+        <p class="cap">NLP pipeline (in progress): thousands of open-ended responses → themes and satisfaction signals → evidence for program decisions</p>
+      </div>
+      <p class="cite">
+        <b>Kalauni, D.</b> (ongoing). Natural language processing of open-ended responses from the Florida Cooperative Extension client survey.
+        <span class="vn">Work in progress — UF/IFAS Program Development &amp; Evaluation Center.</span>
+      </p>
+    </article>
+
+    <p style="margin-top:1.8rem;">
+      <a class="btn btn-ghost" href="https://scholar.google.com/citations?hl=en&amp;user=44QvjcsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">View on Google Scholar →</a>
+    </p>
+  </div>
+</section>
+
+<!-- ================= DISSERTATION ================= -->
+<section class="section">
+  <div class="wrap">
+    <p class="label">Dissertation · Completed 2026</p>
     <h2 class="sec-head reveal">Building the capacity to evaluate — and to use what evaluation reveals.</h2>
     <p class="lead-para reveal">
-      My dissertation examines evaluation capacity building among Florida Cooperative Extension professionals
-      (n&nbsp;=&nbsp;143), validating the Evaluation Capacity Assessment Instrument. A central finding:
+      My dissertation examined evaluation capacity building among Florida Cooperative Extension professionals
+      (n&nbsp;=&nbsp;143) and validated the Evaluation Capacity Assessment Instrument. A central finding:
       <b>organizational capacity mediates the effect of individual capacity</b> on whether evaluation results are
       used and whether evaluation becomes routine practice.
     </p>
